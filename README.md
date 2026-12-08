@@ -1,10 +1,8 @@
 # 郝海亮・个人简历小程序
 
-原生微信小程序（无 UI 框架、无图表库），内容取自三份简历：资深前端 - 拓扑图可视化、全栈 AI 版、前端工程师 - 图谱与本体建模 v4，整体侧重前端方向表达。
+原生微信小程序（无 UI 框架、无图表库）
 
 ## 怎么跑起来
-
-
 
 1. 打开微信开发者工具，选择「导入项目」，目录选到本文件夹 `personal-resume`。
 
@@ -31,7 +29,7 @@ personal-resume/
     └── contact/    求职意向、作品集、专利、教育、转发
 ```
 
-## 前端上花的心思（面试可讲）
+## 前端上花的心思
 
 
 
@@ -45,7 +43,7 @@ personal-resume/
 
 * **可维护性**：内容与视图分离，`utils/resume.js` 单文件承载全部文案与结构，页面只做渲染。
 
-## 内容口径
+## 内容
 
 
 
@@ -57,12 +55,9 @@ personal-resume/
 
 * 专利 2 项沿用简历原文标题与授权号，未扩写。
 * 作品集 3 项，按侧重点排序：insurance-frontend-stack（前端主栈 / 工程化）→ net-topo-lab（图可视化强项）→ qoder-fullstack（全栈 AI 附加）。
-* 求职意向不写期望薪资，薪资区间留到沟通环节。
 
-## 需要你补的两处
+## TODO
 
+1. `project.config.json` 里的 `appid` 换成申请的。
 
-
-1. `project.config.json` 里的 `appid` 换成你自己的。
-
-2. 联系方式（手机 / 邮箱 / 微信）在简历 PDF 里没有，`pages/contact` 目前没放，需要的话在 `utils/resume.js` 加 `contact` 字段并在 `contact.wxml` 里加一行即可。
+2. 联系方式（手机 / 邮箱 / 微信），`pages/contact` 目前没放，需要的话在 `utils/resume.js` 加 `contact` 字段并在 `contact.wxml` 里加一行即可。
