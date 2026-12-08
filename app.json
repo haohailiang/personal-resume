@@ -1,0 +1,31 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/experience/experience",
+    "pages/projects/projects",
+    "pages/skills/skills",
+    "pages/contact/contact"
+  ],
+  "window": {
+    "navigationStyle": "custom",
+    "backgroundColor": "#0B1020",
+    "backgroundTextStyle": "dark"
+  },
+  "tabBar": {
+    "custom": true,
+    "color": "#7C8798",
+    "selectedColor": "#4FD1E8",
+    "backgroundColor": "#0B1020",
+    "borderStyle": "black",
+    "list": [
+      { "pagePath": "pages/index/index", "text": "主页" },
+      { "pagePath": "pages/experience/experience", "text": "经历" },
+      { "pagePath": "pages/projects/projects", "text": "项目" },
+      { "pagePath": "pages/skills/skills", "text": "技能" },
+      { "pagePath": "pages/contact/contact", "text": "联系" }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}
