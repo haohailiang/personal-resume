@@ -1,0 +1,43 @@
+<view class="page {{theme}}">
+  <view style="height: {{statusBarHeight}}px"></view>
+
+  <view class="head">
+    <view class="head-title">工作经历</view>
+    <view class="head-sub">2011 → 2026 · 从 Java 后端到前端与图可视化</view>
+  </view>
+
+  <view class="tl">
+    <view wx:for="{{list}}" wx:key="period" class="tl-item">
+      <view class="tl-rail">
+        <view class="tl-dot {{index === 0 ? 'active' : ''}}"></view>
+        <view wx:if="{{index !== list.length - 1}}" class="tl-line"></view>
+      </view>
+
+      <view class="tl-body">
+        <view class="tl-period">{{item.period}}</view>
+        <view class="tl-card" bindtap="toggle" data-index="{{index}}">
+          <view class="tl-company">{{item.company}}</view>
+          <view class="tl-title-row">
+            <view class="tl-title">{{item.title}}</view>
+            <view class="tl-toggle">{{item.open ? '收起' : '展开'}}</view>
+          </view>
+
+          <view class="chips">
+            <view wx:for="{{item.tags}}" wx:for-item="tag" wx:key="*this" class="chip">{{tag}}</view>
+          </view>
+
+          <view wx:if="{{item.open}}" class="tl-points">
+            <view wx:for="{{item.points}}" wx:for-item="p" wx:key="*this" class="tl-point">
+              <text class="dot"></text>
+              <text class="txt">{{p}}</text>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <view class="wrap foot">
+    <view class="foot-line">2011 年入行，Java 起步 → 2013 转前端 → 2019 起专注图可视化与图谱 → 2022 起做模块设计师</view>
+  </view>
+</view>

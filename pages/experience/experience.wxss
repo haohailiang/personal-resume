@@ -1,0 +1,138 @@
+.head {
+  padding: 30rpx 40rpx 10rpx;
+}
+
+.head-title {
+  font-size: 44rpx;
+  font-weight: 700;
+  letter-spacing: 2rpx;
+}
+
+.head-sub {
+  margin-top: 12rpx;
+  font-size: 24rpx;
+  color: var(--sub);
+}
+
+.tl {
+  padding: 30rpx 40rpx 0;
+}
+
+.tl-item {
+  display: flex;
+}
+
+.tl-rail {
+  width: 44rpx;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 12rpx;
+}
+
+.tl-dot {
+  width: 16rpx;
+  height: 16rpx;
+  border-radius: 50%;
+  background: var(--dim);
+  flex-shrink: 0;
+}
+
+.tl-dot.active {
+  background: var(--accent);
+  box-shadow: 0 0 0 8rpx var(--glow);
+}
+
+.tl-line {
+  flex: 1;
+  width: 2rpx;
+  margin: 10rpx 0;
+  background: var(--line);
+}
+
+.tl-body {
+  flex: 1;
+  padding-bottom: 34rpx;
+  min-width: 0;
+}
+
+.tl-period {
+  font-size: 22rpx;
+  letter-spacing: 1rpx;
+  color: var(--accent);
+  margin-bottom: 14rpx;
+}
+
+.tl-card {
+  padding: 28rpx;
+  border-radius: 24rpx;
+  background: var(--card);
+  border: 1rpx solid var(--line);
+}
+
+.tl-company {
+  font-size: 30rpx;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.tl-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 8rpx;
+  margin-bottom: 20rpx;
+}
+
+.tl-title {
+  flex: 1;
+  font-size: 24rpx;
+  color: var(--sub);
+}
+
+.tl-toggle {
+  font-size: 22rpx;
+  color: var(--accent);
+  padding-left: 16rpx;
+}
+
+.tl-points {
+  margin-top: 6rpx;
+  animation: floatUp 0.3s ease both;
+}
+
+.tl-point {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 14rpx;
+}
+
+.tl-point .dot {
+  width: 8rpx;
+  height: 8rpx;
+  border-radius: 50%;
+  margin: 15rpx 14rpx 0 0;
+  flex-shrink: 0;
+  background: var(--accent-2);
+}
+
+.tl-point .txt {
+  flex: 1;
+  font-size: 25rpx;
+  line-height: 1.72;
+  color: var(--sub);
+}
+
+.foot {
+  margin-top: 10rpx;
+}
+
+.foot-line {
+  padding: 26rpx 28rpx;
+  border-radius: 20rpx;
+  border: 1rpx dashed var(--line);
+  font-size: 23rpx;
+  line-height: 1.7;
+  color: var(--dim);
+}

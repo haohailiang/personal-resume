@@ -1,0 +1,99 @@
+<view class="page {{theme}}">
+  <view style="height: {{statusBarHeight}}px"></view>
+
+  <view class="nav">
+    <view class="nav-brand">
+      <text class="nav-dot"></text>
+      <text class="nav-title">RESUME · 2026</text>
+    </view>
+    <view class="theme-btn" bindtap="toggleTheme">
+      <text>{{theme === 'dark' ? '☾' : '☀'}}</text>
+    </view>
+  </view>
+
+  <!-- Hero -->
+  <view class="hero">
+    <canvas type="2d" id="topo" class="hero-canvas"></canvas>
+    <view class="hero-inner">
+      <view class="avatar-wrap">
+        <view class="avatar">{{profile.initial}}</view>
+      </view>
+      <view class="hero-name">{{profile.name}}</view>
+      <view class="hero-title">{{profile.title}}</view>
+      <view class="hero-sub">{{profile.subtitle}}</view>
+      <view class="hero-meta">
+        <text class="meta-dot"></text>
+        <text>{{profile.meta}}</text>
+      </view>
+      <view class="chips hero-chips">
+        <view wx:for="{{tags}}" wx:key="*this" class="chip">{{item}}</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="wrap">
+    <!-- 数据 -->
+    <view class="stats">
+      <view wx:for="{{stats}}" wx:key="label" class="stat">
+        <view class="stat-value">
+          <text class="stat-num">{{item.value}}</text>
+          <text class="stat-unit">{{item.unit}}</text>
+        </view>
+        <view class="stat-label">{{item.label}}</view>
+      </view>
+    </view>
+
+    <!-- 简介 -->
+    <view class="section">
+      <view class="sec-head">
+        <view class="sec-title"><text class="bar"></text>关于我</view>
+      </view>
+      <view class="card">
+        <view class="t-body">{{intro}}</view>
+        <view class="divider"></view>
+        <view wx:for="{{highlightsList}}" wx:key="*this" class="bullet-row">
+          <text class="bullet"></text>
+          <text class="bullet-text">{{item}}</text>
+        </view>
+      </view>
+    </view>
+
+    <!-- 代表成果 -->
+    <view class="section">
+      <view class="sec-head">
+        <view class="sec-title"><text class="bar"></text>代表成果</view>
+      </view>
+      <view wx:for="{{highlights}}" wx:key="title" class="hl-card">
+        <view class="hl-value">{{item.value}}</view>
+        <view class="hl-right">
+          <view class="hl-title">{{item.title}}</view>
+          <view class="hl-desc">{{item.desc}}</view>
+        </view>
+      </view>
+    </view>
+
+    <!-- 快捷入口 -->
+    <view class="section">
+      <view class="sec-head">
+        <view class="sec-title"><text class="bar"></text>继续浏览</view>
+      </view>
+      <view class="entry-row">
+        <view class="entry" data-url="/pages/projects/projects" bindtap="goTab">
+          <view class="entry-icon">◧</view>
+          <view class="entry-name">项目</view>
+          <view class="entry-desc">4 个主项目</view>
+        </view>
+        <view class="entry" data-url="/pages/skills/skills" bindtap="goTab">
+          <view class="entry-icon">◎</view>
+          <view class="entry-name">技能</view>
+          <view class="entry-desc">能力雷达</view>
+        </view>
+        <view class="entry" data-url="/pages/contact/contact" bindtap="goTab">
+          <view class="entry-icon">✉</view>
+          <view class="entry-name">联系</view>
+          <view class="entry-desc">求职意向</view>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,90 @@
+<view class="page {{theme}}">
+  <view style="height: {{statusBarHeight}}px"></view>
+
+  <view class="head">
+    <view class="head-title">联系与合作</view>
+    <view class="head-sub">求职意向 · 作品集 · 专利与教育</view>
+  </view>
+
+  <view class="wrap">
+    <!-- 求职意向 -->
+    <view class="card intent">
+      <view class="intent-row">
+        <text class="k">求职岗位</text>
+        <text class="v">{{profile.intent}}</text>
+      </view>
+      <view class="intent-row">
+        <text class="k">城市</text>
+        <text class="v">{{profile.city}}</text>
+      </view>
+      <view class="intent-row">
+        <text class="k">到岗时间</text>
+        <text class="v">{{profile.available}}</text>
+      </view>
+      <view class="intent-row last">
+        <text class="k">合作形式</text>
+        <text class="v">长期 / 短期 / 项目制均可</text>
+      </view>
+    </view>
+
+    <!-- 作品集 -->
+    <view class="section">
+      <view class="sec-head">
+        <view class="sec-title"><text class="bar"></text>作品集</view>
+      </view>
+
+      <view wx:for="{{portfolios}}" wx:key="url" class="work-card" bindtap="copyLink" data-url="{{item.url}}">
+        <view class="work-top">
+          <text class="work-index">{{index + 1}}</text>
+          <text class="work-tag">{{item.tag}}</text>
+        </view>
+        <view class="work-name">{{item.name}}</view>
+        <view class="work-desc">{{item.desc}}</view>
+        <view class="work-url">{{item.url}}</view>
+        <view class="work-copy">复制链接 →</view>
+      </view>
+
+      <view class="demo-card">
+        <view class="demo-title">本小程序本身也是作品</view>
+        <view class="demo-text">
+          原生小程序开发，无 UI 框架、无图表库：首页拓扑粒子背景、项目页可下钻拓扑、技能页能力雷达，全部为手写 Canvas 2D 渲染；含自定义 tabBar、亮暗主题与页面级状态同步。
+        </view>
+      </view>
+    </view>
+
+    <!-- 专利 -->
+    <view class="section">
+      <view class="sec-head">
+        <view class="sec-title"><text class="bar"></text>专利</view>
+      </view>
+
+      <view wx:for="{{patents}}" wx:key="no" class="patent" bindtap="copyText" data-text="{{item.no}}">
+        <view class="patent-name">{{item.name}}</view>
+        <view class="patent-meta">
+          <text>{{item.no}}</text>
+          <text class="dot-sep">·</text>
+          <text>{{item.status}}</text>
+        </view>
+      </view>
+    </view>
+
+    <!-- 教育 -->
+    <view class="section">
+      <view class="sec-head">
+        <view class="sec-title"><text class="bar"></text>教育</view>
+      </view>
+
+      <view wx:for="{{education}}" wx:key="school" class="edu">
+        <view class="edu-left">
+          <view class="edu-school">{{item.school}}</view>
+          <view class="edu-major">{{item.major}}</view>
+        </view>
+        <view class="edu-period">{{item.period}}</view>
+      </view>
+    </view>
+
+    <button class="share-btn" open-type="share">转发这份简历</button>
+
+    <view class="footer">郝海亮 · 2026 · 简历小程序</view>
+  </view>
+</view>

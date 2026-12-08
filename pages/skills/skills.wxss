@@ -1,0 +1,89 @@
+.head {
+  padding: 30rpx 40rpx 10rpx;
+}
+
+.head-title {
+  font-size: 44rpx;
+  font-weight: 700;
+  letter-spacing: 2rpx;
+}
+
+.head-sub {
+  margin-top: 10rpx;
+  font-size: 24rpx;
+  color: var(--sub);
+}
+
+.radar-card {
+  margin-top: 24rpx;
+  padding: 10rpx 0 0;
+  border-radius: 28rpx;
+  border: 1rpx solid var(--line);
+  background: var(--card);
+  overflow: hidden;
+}
+
+.radar-canvas {
+  width: 100%;
+  height: 520rpx;
+  display: block;
+}
+
+.radar-note {
+  padding: 0 28rpx 22rpx;
+  font-size: 21rpx;
+  text-align: center;
+  color: var(--dim);
+}
+
+.group {
+  margin-top: 36rpx;
+  padding-bottom: 26rpx;
+  border-bottom: 1rpx solid var(--line);
+}
+
+.group-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 18rpx;
+}
+
+.group-name {
+  font-size: 30rpx;
+  font-weight: 600;
+}
+
+.group-en {
+  font-size: 20rpx;
+  letter-spacing: 1rpx;
+  color: var(--dim);
+}
+
+.bar-wrap {
+  height: 8rpx;
+  border-radius: 999rpx;
+  background: var(--card-strong);
+  overflow: hidden;
+}
+
+.bar {
+  height: 100%;
+  border-radius: 999rpx;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  transition: width 0.8s cubic-bezier(0.22, 0.8, 0.32, 1);
+}
+
+.group-chips {
+  margin-top: 22rpx;
+}
+
+.ai-note {
+  margin-top: 34rpx;
+  padding: 26rpx 28rpx;
+  border-radius: 20rpx;
+  border: 1rpx dashed var(--line);
+  font-size: 22rpx;
+  line-height: 1.7;
+  color: var(--dim);
+}

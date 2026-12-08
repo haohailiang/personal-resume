@@ -1,0 +1,79 @@
+<view class="page {{theme}}">
+  <view style="height: {{statusBarHeight}}px"></view>
+
+  <view class="head">
+    <view class="head-title">项目</view>
+    <view class="head-sub">拓扑与图编辑 · 图谱重构 · 移动端 · AI 全栈</view>
+  </view>
+
+  <!-- 交互演示 -->
+  <view class="wrap">
+    <view class="demo">
+      <view class="demo-head">
+        <view class="demo-title">分层下钻 · 交互演示</view>
+        <view class="demo-reset" bindtap="resetDemo">重置</view>
+      </view>
+      <canvas
+        type="2d"
+        id="topoDemo"
+        class="demo-canvas"
+        bindtouchstart="onDemoTouch"
+      ></canvas>
+      <view class="demo-foot">
+        <text class="demo-hint">点击节点展开 / 收起下一层</text>
+        <text class="demo-count">下钻 {{drillCount}} 次</text>
+      </view>
+      <view class="demo-note">
+        演示分层加载与局部布局重算的交互形态；真实项目 2/3/4 层拓扑加载由 40 秒以上降到 3 秒以内。
+      </view>
+    </view>
+  </view>
+
+  <!-- 筛选 -->
+  <scroll-view class="filter" scroll-x enhanced show-scrollbar="{{false}}">
+    <view class="filter-inner">
+      <view
+        wx:for="{{filters}}"
+        wx:key="key"
+        class="filter-item {{active === item.key ? 'on' : ''}}"
+        data-key="{{item.key}}"
+        bindtap="switchFilter"
+      >{{item.name}}</view>
+    </view>
+  </scroll-view>
+
+  <!-- 列表 -->
+  <view class="wrap">
+    <block wx:for="{{list}}" wx:key="id">
+      <view wx:if="{{active === 'all' || active === item.category}}" class="proj">
+        <view class="proj-top">
+          <view class="proj-name">{{item.name}}</view>
+          <view class="proj-meta">{{item.period}}</view>
+          <view class="proj-role">{{item.role}}</view>
+        </view>
+
+        <view class="chips">
+          <view wx:for="{{item.tags}}" wx:for-item="tag" wx:key="*this" class="chip accent">{{tag}}</view>
+        </view>
+
+        <view class="proj-intro">{{item.intro}}</view>
+
+        <view wx:if="{{item.open}}" class="proj-points">
+          <view wx:for="{{item.points}}" wx:for-item="p" wx:key="*this" class="proj-point">
+            <text class="num">{{index + 1}}</text>
+            <text class="txt">{{p}}</text>
+          </view>
+        </view>
+
+        <view class="proj-bottom">
+          <view class="metrics">
+            <view wx:for="{{item.metrics}}" wx:for-item="m" wx:key="*this" class="metric">{{m}}</view>
+          </view>
+          <view class="more" data-index="{{index}}" bindtap="toggleProject">
+            {{item.open ? '收起' : '技术细节'}}
+          </view>
+        </view>
+      </view>
+    </block>
+  </view>
+</view>

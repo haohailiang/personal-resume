@@ -1,0 +1,32 @@
+<view class="page {{theme}}">
+  <view style="height: {{statusBarHeight}}px"></view>
+
+  <view class="head">
+    <view class="head-title">专业能力</view>
+    <view class="head-sub">图可视化为主轴，前端全栈为底座</view>
+  </view>
+
+  <view class="wrap">
+    <view class="radar-card">
+      <canvas type="2d" id="radar" class="radar-canvas"></canvas>
+      <view class="radar-note">能力分布示意（按项目实战强度自评，非笔试分数）</view>
+    </view>
+
+    <view wx:for="{{groups}}" wx:key="name" class="group">
+      <view class="group-head">
+        <view class="group-name">{{item.name}}</view>
+        <view class="group-en">{{item.en}}</view>
+      </view>
+
+      <view class="bar-wrap">
+        <view class="bar" style="width: {{item.level}}%"></view>
+      </view>
+
+      <view class="chips group-chips">
+        <view wx:for="{{item.items}}" wx:for-item="skill" wx:key="*this" class="chip">{{skill}}</view>
+      </view>
+    </view>
+
+    <view class="ai-note">{{aiNote}}</view>
+  </view>
+</view>

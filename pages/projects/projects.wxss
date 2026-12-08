@@ -1,0 +1,211 @@
+.head {
+  padding: 30rpx 40rpx 26rpx;
+}
+
+.head-title {
+  font-size: 44rpx;
+  font-weight: 700;
+  letter-spacing: 2rpx;
+}
+
+.head-sub {
+  margin-top: 10rpx;
+  font-size: 24rpx;
+  color: var(--sub);
+}
+
+/* 演示区 */
+.demo {
+  border-radius: 28rpx;
+  border: 1rpx solid var(--line);
+  background: var(--bg-soft);
+  overflow: hidden;
+}
+
+.demo-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24rpx 28rpx 12rpx;
+}
+
+.demo-title {
+  font-size: 24rpx;
+  letter-spacing: 2rpx;
+  color: var(--sub);
+}
+
+.demo-reset {
+  font-size: 22rpx;
+  padding: 8rpx 20rpx;
+  border-radius: 999rpx;
+  color: var(--accent);
+  border: 1rpx solid var(--line);
+}
+
+.demo-canvas {
+  width: 100%;
+  height: 520rpx;
+  display: block;
+}
+
+.demo-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6rpx 28rpx;
+}
+
+.demo-hint {
+  font-size: 22rpx;
+  color: var(--dim);
+}
+
+.demo-count {
+  font-size: 22rpx;
+  color: var(--accent);
+}
+
+.demo-note {
+  padding: 14rpx 28rpx 26rpx;
+  font-size: 21rpx;
+  line-height: 1.65;
+  color: var(--dim);
+}
+
+/* 筛选 */
+.filter {
+  margin-top: 40rpx;
+  white-space: nowrap;
+}
+
+.filter-inner {
+  display: inline-flex;
+  padding: 0 40rpx;
+}
+
+.filter-item {
+  flex-shrink: 0;
+  margin-right: 16rpx;
+  padding: 14rpx 28rpx;
+  border-radius: 999rpx;
+  font-size: 24rpx;
+  color: var(--sub);
+  border: 1rpx solid var(--line);
+  background: transparent;
+  transition: all 0.2s ease;
+}
+
+.filter-item.on {
+  color: #04121a;
+  border-color: transparent;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  font-weight: 600;
+}
+
+.page.light .filter-item.on {
+  color: #ffffff;
+}
+
+/* 项目卡 */
+.proj {
+  margin-top: 26rpx;
+  padding: 32rpx;
+  border-radius: 28rpx;
+  border: 1rpx solid var(--line);
+  background: var(--card);
+  animation: floatUp 0.4s ease both;
+}
+
+.proj-name {
+  font-size: 32rpx;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.proj-meta {
+  margin-top: 12rpx;
+  font-size: 22rpx;
+  letter-spacing: 1rpx;
+  color: var(--accent);
+}
+
+.proj-role {
+  margin-top: 4rpx;
+  font-size: 22rpx;
+  color: var(--dim);
+}
+
+.proj .chips {
+  margin-top: 20rpx;
+}
+
+.proj-intro {
+  font-size: 26rpx;
+  line-height: 1.75;
+  color: var(--sub);
+}
+
+.proj-points {
+  margin-top: 22rpx;
+  padding-top: 22rpx;
+  border-top: 1rpx solid var(--line);
+  animation: floatUp 0.35s ease both;
+}
+
+.proj-point {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 16rpx;
+}
+
+.proj-point .num {
+  width: 34rpx;
+  height: 34rpx;
+  flex-shrink: 0;
+  margin: 4rpx 14rpx 0 0;
+  border-radius: 50%;
+  font-size: 20rpx;
+  line-height: 34rpx;
+  text-align: center;
+  color: var(--accent);
+  background: var(--glow);
+}
+
+.proj-point .txt {
+  flex: 1;
+  font-size: 25rpx;
+  line-height: 1.72;
+  color: var(--sub);
+}
+
+.proj-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20rpx;
+  padding-top: 20rpx;
+  border-top: 1rpx solid var(--line);
+}
+
+.metrics {
+  display: flex;
+  flex-wrap: wrap;
+  flex: 1;
+}
+
+.metric {
+  font-size: 21rpx;
+  margin-right: 14rpx;
+  padding: 8rpx 16rpx;
+  border-radius: 8rpx;
+  color: var(--accent);
+  background: var(--glow);
+}
+
+.more {
+  flex-shrink: 0;
+  font-size: 22rpx;
+  padding-left: 20rpx;
+  color: var(--accent);
+}
